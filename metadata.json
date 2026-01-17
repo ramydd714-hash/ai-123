@@ -1,0 +1,7 @@
+{
+  "name": "Gemini AI Workspace",
+  "description": "A sophisticated multi-functional AI workspace supporting text generation, image creation, and real-time audio interaction using Gemini 3 and 2.5 models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
